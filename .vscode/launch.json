@@ -1,0 +1,30 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MyPi",
+            "request": "launch",
+            "mainClass": "calc.MyPi",
+            "projectName": "Numbers_d55119eb"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "MyPrimes",
+            "request": "launch",
+            "mainClass": "calc.MyPrimes",
+            "args": [
+                10000
+            ]
+        }
+    ]
+}
